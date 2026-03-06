@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "activepieces-node-mcp": {
+      "command": "node",
+      "args": ["/your-path-to/dist/index.js"],
+      "env": {
+        "ACTIVEPIECES_API_KEY": "YOUR_API_KEY_HERE",
+        "ACTIVEPIECES_API_URL": "https://cloud.activepieces.com/api"
+      }
+    }
+  }
+}
